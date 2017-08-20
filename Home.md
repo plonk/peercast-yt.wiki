@@ -1,6 +1,11 @@
 ここは PeerCast YT Wiki です。
 
-コンテンツは右のメニューから。
+## 配信する
+
+* [[フェッチ配信のやり方]]
+* [[HTTP Push 配信のやり方]] (FFmpeg)
+* [[RTMPプロトコル対応エンコーダーでの配信のやり方]] (OBS, FFmpeg)
+* [[Windows Media HTTP Push 配信のやり方]] (WME, Expression Encoder)
 
 ## 外部リンク
 
