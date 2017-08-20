@@ -2,10 +2,10 @@
 
 ## 配信する
 
-* [[フェッチ配信のやり方]]
+* [[フェッチ配信のやり方]] (WME, Expression Encoder, KoToEncoder)
 * [[HTTP Push 配信のやり方]] (FFmpeg)
 * [[RTMPプロトコル対応エンコーダーでの配信のやり方]] (OBS, FFmpeg)
-* [[Windows Media HTTP Push 配信のやり方]] (WME, Expression Encoder)
+* [[Windows Media HTTP Push 配信のやり方]] (WME, Expression Encoder, KoToEncoder)
 
 ## 外部リンク
 
