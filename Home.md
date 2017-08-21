@@ -7,6 +7,11 @@
 * [[RTMPプロトコル対応エンコーダーでの配信のやり方]] (OBS, FFmpeg)
 * [[Windows Media HTTP Push 配信のやり方]] (WME, Expression Encoder, KoToEncoder)
 
+## 開発者向けの情報
+
+* [[JSON-RPC API]]
+* [[継続パケット拡張]]
+
 ## 外部リンク
 
 * [Docker で PeerCast YT を動かす](http://ie.pcgw.pgw.jp/2017/05/05/peercast-yt-docker.html)
