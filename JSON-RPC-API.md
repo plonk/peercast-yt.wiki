@@ -19,7 +19,7 @@ PeerCastStation の JSON-RPC API については PeerCastStation Wiki の
 |checkBandWidth                   |×   |           |
 |checkPorts                       |×   |           |
 |checkUpdate                      |×   |           |
-|clearLog                         |×   |           |
+|clearLog                         |○   |YT22から。  |
 |getAuthToken                     |×   |           |
 |getBroadcastHistory              |×   |           |
 |getChannelConnections            |○   |           |
@@ -31,11 +31,11 @@ PeerCastStation の JSON-RPC API については PeerCastStation Wiki の
 |getContentReaders                |×   |           |
 |getExternalIPAddresses           |×   |           |
 |getListeners                     |×   |           |
-|getLog                           |×   |           |
-|getLogSettings                   |×   |           |
-|getNewVersions                   |○   |単に空配列を返す |
-|getNotificationMessages          |○   |単に空配列を返す |
-|getPlugins                       |○   |単に空配列を返す |
+|getLog                           |○   |YT22から。  |
+|getLogSettings                   |○   |YT22から。  |
+|getNewVersions                   |○   |単に空配列を返す。|
+|getNotificationMessages          |○   |単に空配列を返す。|
+|getPlugins                       |○   |単に空配列を返す。|
 |getSettings                      |○   |           |
 |getSourceStreams                 |○   |           |
 |getStatus                        |○   |           |
@@ -45,14 +45,14 @@ PeerCastStation の JSON-RPC API については PeerCastStation Wiki の
 |getYellowPageProtocols           |○   |           |
 |getYellowPages                   |○   |           |
 |removeListener                   |×   |           |
-|removeYellowPage                 |○   |常にエラーを返す |
+|removeYellowPage                 |○   |常にエラーを返す。 |
 |resetListenerAuthenticationKey   |×   |           |
 |restartAnnounce                  |×   |           |
 |restartChannelConnection         |×   |           |
 |setChannelInfo                   |○   |           |
 |setListenerAccepts               |×   |           |
 |setListenerAuthorizationRequired |×   |           |
-|setLogSettings                   |×   |           |
+|setLogSettings                   |○   |YT22から。  |
 |setSettings                      |○   |           |
 |stopAnnounce                     |×   |           |
 |stopChannel                      |○   |           |
